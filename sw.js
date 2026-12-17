@@ -1,5 +1,5 @@
 // 商事法題庫 service worker：題庫整包預先快取，字型第一次載入後也存起來，之後完全離線可用
-const VERSION = 'v11-2026-12-12-civ-official';
+const VERSION = 'v12-2026-12-17-mock';
 const CORE = 'core-' + VERSION, FONTS = 'fonts';
 const ASSETS = ['./', './index.html', './manifest.webmanifest',
   './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png',
